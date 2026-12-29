@@ -218,9 +218,18 @@ CITIES = {
  [("Wind through the Temecula Valley", '''<p>Santa Ana winds can push through the Temecula Valley corridor toward the coast. Thinning top-heavy trees and removing deadwood before late fall reduces the chance of limbs landing on roofs, fences, or cars.</p>'''),
   ("Hillside lots and open space", '''<p>Homes near the eastern and southern hills sit closer to brushy open land. Dead tree removal, limbing up, and clearing dry growth near structures matter more there than in the flatter tract neighborhoods.</p>'''+FIRE_P),
   ("Palms and newer tracts", '''<p>Many newer Temecula yards have Mexican fan palms and queen palms that need annual dead-frond and seed-pod cleanup. Over-pruning healthy green fronds stresses palms, so ask for dead material only unless a specific reason calls for more.</p>''')],
- ["Corona","Moreno Valley","Riverside"],
+ ["Murrieta","Corona","Moreno Valley","Riverside"],
  [("When should I trim trees before wind season in Temecula?","Santa Ana winds are most common from September through May. Many homeowners schedule thinning and palm cleanup before late fall."),
   ("Do hillside Temecula homes need brush clearance?","If your parcel is in a mapped fire hazard area, state law requires up to 100 feet of defensible space, and local weed abatement rules may also apply. Check the county fire hazard map for your address.")],
+ [S_NWS,S_4291,S_RIVFHSZ]),
+"murrieta": C_("Murrieta","Riverside",
+ "Murrieta sits in southwestern Riverside County just north of Temecula along the I-15 and I-215 corridor, with neighborhoods from Historic Downtown and Murrieta Hot Springs to Bear Creek, Greer Ranch, and hillside parcels bordering the Santa Rosa Plateau. Palm trimming, shade-tree pruning, dead tree removal, and brush clearance are common requests.",
+ [("Santa Ana winds across the valley", '''<p>Dry offshore winds sweep through the Murrieta and Temecula valley each fall and winter. Thinning heavy canopies and removing dead or crossing limbs before wind season lowers the risk of broken branches hitting roofs, fences, or vehicles.</p>'''),
+  ("Hillside lots near open space", '''<p>Western and eastern Murrieta neighborhoods near the Santa Rosa Plateau and open foothills sit close to dry brush. Limbing up trees, removing deadwood, and keeping flammable vegetation away from structures are especially important on edge-of-town lots.</p>'''+FIRE_P),
+  ("Palms and suburban shade trees", '''<p>Many Murrieta yards feature Mexican fan palms, queen palms, and mature ornamental shade trees that need periodic dead-frond cleanup and structural pruning. Ask for dead fronds and seed pods to be removed without over-trimming healthy green growth.</p>''')],
+ ["Temecula","Corona","Moreno Valley","Riverside"],
+ [("When is the best time to trim trees in Murrieta?","Many homeowners schedule canopy thinning and palm cleanup before peak Santa Ana wind season in fall, while structural pruning of deciduous trees is often done during cooler months."),
+  ("Do hillside Murrieta homes need defensible space clearance?","Parcels in mapped fire hazard severity zones are subject to California defensible space rules (up to 100 feet around structures) and local weed-abatement requirements. Check the county fire hazard map for your address.")],
  [S_NWS,S_4291,S_RIVFHSZ]),
 }
 for k,v in CITIES.items():
@@ -235,7 +244,7 @@ def CITY_FAQ_COMMON(c):
     return [(f"How much does tree removal cost in {c['name']}?", f"It depends on the tree's size, species, condition, how close it is to buildings or power lines, access, and whether you want haul-away and stump grinding. Comparing two or three written quotes from {c['name']}-area providers is the best way to know. See our <a href=\"../guides/tree-removal-cost-inland-empire.html\">tree removal cost guide</a>.")]
 
 HOME_TITLE = "Tree Removal & Palm Trimming Quotes | Inland Empire | IE Tree Quotes"
-HOME_DESC = "Free quotes from local pros for tree removal, trimming, palm trimming, and stump grinding in San Bernardino, Riverside, Fontana, and 18+ Inland Empire cities."
+HOME_DESC = "Free quotes from local pros for tree removal, trimming, palm trimming, and stump grinding in San Bernardino, Riverside, Fontana, and 19+ Inland Empire cities."
 HERO_HTML = '''<h1>Tree removal, trimming & palm tree service quotes in the Inland Empire</h1>
 <p>Tell us about your tree job once and we'll connect you with local tree service providers in San Bernardino, Riverside, Fontana, Redlands, and nearby cities. It's free, and you don't have to hire anyone.</p>
 <ul class="checks"><li>One short request, free quotes from local providers</li><li>Removals, trimming, palms, stumps, storm cleanup</li><li>No cost and no obligation to hire</li></ul>'''
@@ -259,7 +268,7 @@ SERVICES_INTRO = "Here are the most common tree jobs homeowners and property man
 SERVICES_NOTE = "Prices depend on tree size, species, access, and hazards. The only reliable number is a written quote from a licensed, insured provider who has seen the job."
 SERVICES_EXTRA = '''<h2>Before you book</h2><p>Read our guides on <a href="guides/palm-tree-trimming-season-california.html">when to trim palms</a>, <a href="guides/defensible-space-brush-clearance-inland-empire.html">defensible space and brush clearance</a>, and <a href="guides/tree-removal-permits-inland-empire.html">tree permits in Inland Empire cities</a>.</p>'''
 AREAS_TITLE = "Tree Service Areas: San Bernardino & Riverside County | IE Tree Quotes"
-AREAS_DESC = "Tree service quotes in 19 Inland Empire cities, including San Bernardino, Riverside, Fontana, Ontario, Corona, Moreno Valley, Redlands, and Rancho Cucamonga."
+AREAS_DESC = "Tree service quotes in 20 Inland Empire cities, including San Bernardino, Riverside, Fontana, Ontario, Corona, Moreno Valley, Redlands, and Rancho Cucamonga."
 GUIDES_TITLE = "Tree Care Guides for Inland Empire Homeowners | IE Tree Quotes"
 GUIDES_DESC = "Plain-English guides on tree removal costs, palm trimming season, defensible space, Santa Ana wind prep, permits, and hiring a licensed tree service."
 GUIDES_INTRO = "Practical, sourced answers to the questions Inland Empire homeowners ask most about their trees."
