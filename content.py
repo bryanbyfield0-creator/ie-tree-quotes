@@ -4,7 +4,6 @@ BRAND = "Inland Empire Tree Quotes"
 SHORT_BRAND = "IE Tree Quotes"
 EMOJI = "🌳"
 EMAIL = "bryanbyfield0@gmail.com"
-PHONE = "909-361-0443"
 # FormSubmit hashed endpoint (keeps the email address out of the page source). Do not change.
 FORM_ACTION = "https://formsubmit.co/f205ca1265cc5630d4c6253a9913f917"
 FORM_SUBJECT = "New tree service quote request (IE Tree Quotes)"
