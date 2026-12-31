@@ -230,6 +230,13 @@ CITIES = {
  [("When is the best time to trim trees in Murrieta?","Many homeowners schedule canopy thinning and palm cleanup before peak Santa Ana wind season in fall, while structural pruning of deciduous trees is often done during cooler months."),
   ("Do hillside Murrieta homes need defensible space clearance?","Parcels in mapped fire hazard severity zones are subject to California defensible space rules (up to 100 feet around structures) and local weed-abatement requirements. Check the county fire hazard map for your address.")],
  [S_NWS,S_4291,S_RIVFHSZ]),
+"perris": C_("Perris",
+ "Riverside",
+ "Perris is a city in western Riverside County along Interstate 215, south of Moreno Valley and north of Menifee. You can use this site to request tree service quotes for trimming, removal, palm tree care, stump grinding, or cleanup of branches and yard debris at a Perris property.",
+ [["Preparing for tree work in Perris","<p>Before requesting quotes, note the approximate size of each tree, which branches you want trimmed or whether you want the whole tree removed, and whether hauling away debris or grinding the stump should be included. Mention nearby roofs, fences, power lines, and access to the yard. If a tree or branch is near power lines, stay clear and contact the electric utility.</p>"],["Checking local requirements","<p>Check with the City of Perris before removing a tree, especially if it is on a public street, sidewalk, or parkway or may be on a shared property line. If your property belongs to a homeowners association, review its rules as well. See our <a href=\"../guides/tree-removal-permits-inland-empire.html\">tree removal permits guide</a> and our <a href=\"../guides/hiring-licensed-tree-service-california.html\">guide to hiring a licensed tree service</a>.</p>"]],
+ ["Moreno Valley","Murrieta","Riverside"],
+ [["How do I request a tree service quote in Perris?","Send a request through our contact form, select Perris as your city, and describe the tree work you need along with any access details."],["Do I need a permit to remove a tree in Perris?","Check with the City of Perris before starting work to confirm whether any requirements apply to your tree and property."]],
+ [("City of Perris", "https://www.cityofperris.org"), S_NWS]),
 }
 for k,v in CITIES.items():
     assert v["name"].lower().replace(" ","-")==k, k
@@ -243,7 +250,7 @@ def CITY_FAQ_COMMON(c):
     return [(f"How much does tree removal cost in {c['name']}?", f"It depends on the tree's size, species, condition, how close it is to buildings or power lines, access, and whether you want haul-away and stump grinding. Comparing two or three written quotes from {c['name']}-area providers is the best way to know. See our <a href=\"../guides/tree-removal-cost-inland-empire.html\">tree removal cost guide</a>.")]
 
 HOME_TITLE = "Tree Removal & Palm Trimming Quotes | Inland Empire | IE Tree Quotes"
-HOME_DESC = "Free quotes from local pros for tree removal, trimming, palm trimming, and stump grinding in San Bernardino, Riverside, Fontana, and 19+ Inland Empire cities."
+HOME_DESC = "Free quotes from local pros for tree removal, trimming, palm trimming, and stump grinding in San Bernardino, Riverside, Fontana, and 20+ Inland Empire cities."
 HERO_HTML = '''<h1>Tree removal, trimming & palm tree service quotes in the Inland Empire</h1>
 <p>Tell us about your tree job once and we'll connect you with local tree service providers in San Bernardino, Riverside, Fontana, Redlands, and nearby cities. It's free, and you don't have to hire anyone.</p>
 <ul class="checks"><li>One short request, free quotes from local providers</li><li>Removals, trimming, palms, stumps, storm cleanup</li><li>No cost and no obligation to hire</li></ul>'''
@@ -267,7 +274,7 @@ SERVICES_INTRO = "Here are the most common tree jobs homeowners and property man
 SERVICES_NOTE = "Prices depend on tree size, species, access, and hazards. The only reliable number is a written quote from a licensed, insured provider who has seen the job."
 SERVICES_EXTRA = '''<h2>Before you book</h2><p>Read our guides on <a href="guides/palm-tree-trimming-season-california.html">when to trim palms</a>, <a href="guides/defensible-space-brush-clearance-inland-empire.html">defensible space and brush clearance</a>, and <a href="guides/tree-removal-permits-inland-empire.html">tree permits in Inland Empire cities</a>.</p>'''
 AREAS_TITLE = "Tree Service Areas: San Bernardino & Riverside County | IE Tree Quotes"
-AREAS_DESC = "Tree service quotes in 20 Inland Empire cities, including San Bernardino, Riverside, Fontana, Ontario, Corona, Moreno Valley, Redlands, and Rancho Cucamonga."
+AREAS_DESC = "Tree service quotes in 21 Inland Empire cities, including San Bernardino, Riverside, Fontana, Ontario, Corona, Moreno Valley, Redlands, and Rancho Cucamonga."
 GUIDES_TITLE = "Tree Care Guides for Inland Empire Homeowners | IE Tree Quotes"
 GUIDES_DESC = "Plain-English guides on tree removal costs, palm trimming season, defensible space, Santa Ana wind prep, permits, and hiring a licensed tree service."
 GUIDES_INTRO = "Practical, sourced answers to the questions Inland Empire homeowners ask most about their trees."
