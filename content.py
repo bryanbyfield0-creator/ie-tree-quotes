@@ -237,6 +237,13 @@ CITIES = {
  ["Moreno Valley","Murrieta","Riverside"],
  [["How do I request a tree service quote in Perris?","Send a request through our contact form, select Perris as your city, and describe the tree work you need along with any access details."],["Do I need a permit to remove a tree in Perris?","Check with the City of Perris before starting work to confirm whether any requirements apply to your tree and property."]],
  [("City of Perris", "https://www.cityofperris.org"), S_NWS]),
+"lake-elsinore": C_("Lake Elsinore",
+ "Riverside",
+ "Lake Elsinore is a city in southwestern Riverside County, situated around the lake of the same name along Interstate 15, between Corona and Murrieta. You can use this site to request tree service quotes for trimming, removal, palm tree care, stump grinding, or cleanup of branches and yard debris at a Lake Elsinore property.",
+ [["Describing tree work on a Lake Elsinore property","<p>When asking for quotes, describe each tree and the work you want done, whether that is thinning a shade tree, trimming a palm, removing a dead tree, or grinding a stump. Photos help providers see the condition of the tree. Let them know if the yard is on a slope, if equipment would need to pass through a narrow gate, or if branches overhang a roof, fence, patio, or outdoor gathering area. If a tree or branch is near power lines, stay clear and contact the electric utility.</p>"],["Checking local requirements","<p>Visit the official City of Lake Elsinore website and check with the city before removing a tree, especially one near a sidewalk, public street, or shared property line. If your home is part of a homeowners association, review its landscaping rules too. Ask providers whether their quote includes hauling away branches and cleaning up the work area. See our <a href=\"../guides/tree-removal-permits-inland-empire.html\">tree removal permits guide</a> and our <a href=\"../guides/hiring-licensed-tree-service-california.html\">guide to hiring a licensed tree service</a>.</p>"]],
+ ["Perris","Murrieta","Corona","Temecula"],
+ [["How do I request a tree service quote in Lake Elsinore?","Send a request through our contact form, select Lake Elsinore as your city, and describe the tree work you need along with any access details."],["Do I need a permit to remove a tree in Lake Elsinore?","Check with the City of Lake Elsinore through its official website before starting work to confirm whether any requirements apply to your tree and property."]],
+ [("City of Lake Elsinore", "https://www.lake-elsinore.org"), S_NWS]),
 }
 for k,v in CITIES.items():
     assert v["name"].lower().replace(" ","-")==k, k
